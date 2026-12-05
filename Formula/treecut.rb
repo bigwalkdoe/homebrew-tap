@@ -1,20 +1,20 @@
 class Treecut < Formula
   desc "Local-first AST, SQLite-cached, and Git-diff context slicer for AI coding agents"
   homepage "https://github.com/bigwalkdoe/treecut"
-  version "0.4.5"
+  version "0.4.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.5/treecut-aarch64-apple-darwin.tar.xz"
-      sha256 "bae9d1c55debd28e6bcd3104b0efb2f5ec3239bfb89a912b9aed6c7da9327d04"
+      url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.6/treecut-aarch64-apple-darwin.tar.xz"
+      sha256 "159c408f222aabb53feaca5d671333d534fa41e20a69c14fe41d14c31d6819ff"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.5/treecut-x86_64-apple-darwin.tar.xz"
-      sha256 "44834ceea0215f4ca0d639b0a1bca893a2620ff62d89dd149eb9c065acd5ecd5"
+      url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.6/treecut-x86_64-apple-darwin.tar.xz"
+      sha256 "e8b7390ee7200ba14c50052499fdb4cc125257e131b5e41869282e983c885162"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.5/treecut-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "e6afd448dc16f89408b634c57aa8ee0748bf67e322d48005069e68e2b35c7efb"
+    url "https://github.com/bigwalkdoe/treecut/releases/download/v0.4.6/treecut-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "952667cff7240788ee250bd857f7f01571d2b5eea7b229e39ed3155da73001b5"
   end
   license any_of: ["MIT", "Apache-2.0"]
 
